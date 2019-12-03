@@ -1,4 +1,4 @@
-Date: Tue, January 27, 2020
+Date: Mon, January 27, 2020
 
 Time: TBD
 
