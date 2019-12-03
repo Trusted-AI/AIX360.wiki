@@ -1,6 +1,6 @@
-Date: Tue, January 29, 2020
+Date: Tue, January 27, 2020
 
-Time: 3:00 - 6:30pm (with 30 minute break)
+Time: TBD
 
 Location: Barcelona, Spain
 
