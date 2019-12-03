@@ -4,7 +4,7 @@ Time: TBD
 
 Location: Barcelona, Spain
 
-Presenters: TBD
+Presenters: Vijay Arya, Amit Dhurandhar, Dennis Wei
 
 Conference [link](https://fatconference.org/2020/acceptedtuts.html)
 
