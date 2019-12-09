@@ -42,4 +42,6 @@ The tutorial will be aimed at an audience with different backgrounds and compute
 
 3. Complete the simple 3-question survey so we can tailor the tutorial to our audience.   Be sure to click the "complete survey" button after answering the 3 questions.
 
+4. Please bring your laptop as this is a hands-on tutorial.
+
 Thanks!
