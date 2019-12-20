@@ -40,8 +40,6 @@ The tutorial will be aimed at an audience with different backgrounds and compute
 
 2. Please try to install the AIX360 library ahead of time by following these instructions: https://github.com/IBM/AIX360#setup
 
-3. Complete the simple 3-question survey so we can tailor the tutorial to our audience.   Be sure to click the "complete survey" button after answering the 3 questions.
-
-4. Please bring your laptop as this is a hands-on tutorial.
+3. Please bring your laptop as this is a hands-on tutorial.
 
 Thanks!
