@@ -1,6 +1,6 @@
 Date: Mon, January 27, 2020
 
-Time: TBD 
+Time: TBD     
 
 Location: Barcelona, Spain at the [Barceló Sants hotel](https://www.barcelo.com/en-us/barcelo-hotels/hotels/spain/barcelona/barcelo-sants/)
 
@@ -8,7 +8,7 @@ Presenters: Vijay Arya, Amit Dhurandhar, Dennis Wei
 
 ACM FAT* Conference [[link]](https://fatconference.org/2020/acceptedtuts.html) .      
 
-Tutorial [slides](/files/AIX360-FAT2020.pdf "AIX360 Tutorial Slides")
+[Tutorial slides](/files/AIX360-FAT2020.pdf "AIX360 Tutorial Slides")
 
 ## Content ##
 
