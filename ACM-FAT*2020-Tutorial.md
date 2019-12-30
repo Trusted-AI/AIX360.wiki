@@ -8,7 +8,7 @@ Presenters: Vijay Arya, Amit Dhurandhar, Dennis Wei
 
 ACM FAT* Conference [[link]](https://fatconference.org/2020/acceptedtuts.html) .      
 
-[Tutorial slides](/files/AIX360-FAT2020.pdf "AIX360 Tutorial Slides")
+[Tutorial slides](files/AIX360-FAT2020.pdf "AIX360 Tutorial Slides")
 
 ## Content ##
 
