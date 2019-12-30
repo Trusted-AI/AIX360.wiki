@@ -1,12 +1,14 @@
 Date: Mon, January 27, 2020
 
-Time: TBD
+Time: TBD 
 
 Location: Barcelona, Spain at the [Barceló Sants hotel](https://www.barcelo.com/en-us/barcelo-hotels/hotels/spain/barcelona/barcelo-sants/)
 
 Presenters: Vijay Arya, Amit Dhurandhar, Dennis Wei
 
-ACM FAT* Conference [[link]](https://fatconference.org/2020/acceptedtuts.html)
+ACM FAT* Conference [[link]](https://fatconference.org/2020/acceptedtuts.html) .      
+
+Tutorial [slides]()
 
 ## Content ##
 
@@ -38,8 +40,22 @@ The tutorial will be aimed at an audience with different backgrounds and compute
     1. Join the AIX360 Slack channel: [Instructions](http://aix360.mybluemix.net/community)
     2. Subscribe to the #fat-tutorial-2020 channel.  You can do this by clicking on "Channels" in Slack and searching for "fat-tutorial-2020".
 
-2. Please try to install the AIX360 library ahead of time by following these instructions: https://github.com/IBM/AIX360#setup
+2. Please bring your laptop as this is a hands-on tutorial.
 
-3. Please bring your laptop as this is a hands-on tutorial.
+3. Please install the anaconda python distribution and AIX360 library ahead of time by following these instructions:   
+   1. Install anaconda python distribution by following instructions here:     
+https://www.anaconda.com/distribution/#download-section (Python 3.x version) 
+   2. Create a python virtual env, clone AIX360 github repository, and install it by following instructions here:    
+https://github.com/IBM/AIX360#setup
+   3. Run a jupyter notebook server locally on your machine by following instructions here:    
+https://jupyter-notebook.readthedocs.io/en/stable/notebook.html#starting-the-notebook-server
+   4. Register and download FICO and ISIC datasets:     
+      * [FICO Dataset](https://community.fico.com/s/explainable-machine-learning-challenge?tabset-3158a=2)
+      * [ISIC Dataset](https://challenge2018.isic-archive.com/task3/) 
+   5. Try running the following jupyter notebooks locally on your machine: 
+      * https://github.com/IBM/AIX360/blob/master/examples/tutorials/HELOC.ipynb
+      * https://github.com/IBM/AIX360/blob/master/examples/tutorials/CDC.ipynb
+      * https://github.com/IBM/AIX360/blob/master/examples/tutorials/dermoscopy.ipynb
+
 
 Thanks!
