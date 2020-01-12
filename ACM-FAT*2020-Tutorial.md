@@ -1,4 +1,6 @@
-**Date**: Mon, January 27, 2020  
+**AI Explainability 360**   
+    
+**Date**: Monday, January 27, 2020  
 
 **Time**:   
 13:00-14:30: Tutorial Session 1  
