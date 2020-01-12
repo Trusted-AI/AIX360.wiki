@@ -1,12 +1,16 @@
-Date: Mon, January 27, 2020
+**Date**: Mon, January 27, 2020  
 
-Time: TBD     
+**Time**:   
+13:00-14:30: Tutorial Session 1  
+14:30-15:00: Coffee break  
+15:00-16:30: Tutorial Session 2   
 
-Location: Barcelona, Spain at the [Barceló Sants hotel](https://www.barcelo.com/en-us/barcelo-hotels/hotels/spain/barcelona/barcelo-sants/)
+**Location**: Barcelona, Spain at the [Barceló Sants hotel](https://www.barcelo.com/en-us/barcelo-hotels/hotels/spain/barcelona/barcelo-sants/), Room MR7.   
 
-Presenters: Vijay Arya, Amit Dhurandhar, Dennis Wei
+**Presenters**: Vijay Arya, Amit Dhurandhar, Dennis Wei
 
-ACM FAT* Conference [[link]](https://fatconference.org/2020/acceptedtuts.html) .      
+ACM FAT* Tutorials [[link]](https://fatconference.org/2020/acceptedtuts.html).      
+ACM FAT* Program Schedule [[link]](https://fatconference.org/2020/programschedule.html). 
 
 [Tutorial slides](files/AIX360-FAT2020.pdf "AIX360 Tutorial Slides")
 
