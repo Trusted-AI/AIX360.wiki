@@ -28,7 +28,7 @@ A major motivation for creating AIX360 is that there are many ways to explain: d
 
 * Introduction to AI explainability and AIX360
 * Background and glossary
-* Interactive web demo
+* [Interactive web demo](https://aix360.mybluemix.net/data)
 * Taxonomy for choosing explanation algorithms
 * Jupyter notebook examples
   * Consumer lending
