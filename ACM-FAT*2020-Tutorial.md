@@ -59,9 +59,9 @@ https://jupyter-notebook.readthedocs.io/en/stable/notebook.html#starting-the-not
       * [FICO Dataset](https://community.fico.com/s/explainable-machine-learning-challenge?tabset-3158a=2)
       * [ISIC Dataset](https://challenge2018.isic-archive.com/task3/) 
    5. Try running the following jupyter notebooks locally on your machine: 
-      * https://github.com/IBM/AIX360/blob/master/examples/tutorials/HELOC.ipynb
-      * https://github.com/IBM/AIX360/blob/master/examples/tutorials/CDC.ipynb
-      * https://github.com/IBM/AIX360/blob/master/examples/tutorials/dermoscopy.ipynb
+      * Consumer lending: https://github.com/IBM/AIX360/blob/master/examples/tutorials/HELOC.ipynb
+      * Health and nutrition: https://github.com/IBM/AIX360/blob/master/examples/tutorials/CDC.ipynb
+      * Medical images: https://github.com/IBM/AIX360/blob/master/examples/tutorials/dermoscopy.ipynb
 
 
 Thanks!
