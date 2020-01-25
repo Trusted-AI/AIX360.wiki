@@ -57,7 +57,7 @@ https://github.com/IBM/AIX360#setup
 https://jupyter-notebook.readthedocs.io/en/stable/notebook.html#starting-the-notebook-server
    4. Register and download FICO and ISIC datasets:     
       * [FICO Dataset](https://community.fico.com/s/explainable-machine-learning-challenge?tabset-3158a=2)
-      * [ISIC Dataset](https://challenge2018.isic-archive.com/task3/) 
+      * [ISIC Dataset](https://challenge.kitware.com/#phase/5abcbc6f56357d0139260e66)(-> "Participate in this phase" -> login (e.g. using your google/github account) -> Download training and ground truth data zip files) 
    5. Try running the following jupyter notebooks locally on your machine: 
       * Consumer lending: https://github.com/IBM/AIX360/blob/master/examples/tutorials/HELOC.ipynb
       * Health and nutrition: https://github.com/IBM/AIX360/blob/master/examples/tutorials/CDC.ipynb
