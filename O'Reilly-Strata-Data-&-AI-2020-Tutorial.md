@@ -48,7 +48,7 @@ The tutorial will be aimed at an audience with different backgrounds and compute
 https://www.anaconda.com/distribution/#download-section (Python 3.x version) 
    2. Create a Python virtual environment (recommended), clone the AIX360 GitHub repository, and install it by following instructions here:    
 https://github.com/IBM/AIX360#setup
-   3. Run a Jupyter notebook server locally on your machine by following instructions here. If you created a Python virtual environment in step 2, make sure to run the command within it.    
+   3. Run a Jupyter notebook server locally on your machine by following instructions below. If you created a Python virtual environment in the previous step, make sure to run the command within it.    
 https://jupyter-notebook.readthedocs.io/en/stable/notebook.html#starting-the-notebook-server
    4. Register and download FICO and ISIC datasets:     
       * [FICO Dataset](https://community.fico.com/s/explainable-machine-learning-challenge?tabset-3158a=2)
