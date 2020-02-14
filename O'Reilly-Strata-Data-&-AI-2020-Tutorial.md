@@ -38,7 +38,7 @@ The tutorial will be aimed at an audience with different backgrounds and compute
 ## Instructions for Attendees ##
 
 1. Please join the Slack channel dedicated to this tutorial. It can be used to communicate with the presenter and other attendees.
-    1. Join the AIX360 Slack channel: [Instructions](http://aix360.mybluemix.net/community)
+    1. Join the AIX360 Slack workspace: [Instructions](http://aix360.mybluemix.net/community)
     2. Subscribe to the #oreilly-ai-tutorial-2020 channel.  You can do this by clicking on "Channels" in Slack and searching for "oreilly-ai-tutorial-2020".
 
 2. **Please bring your laptop** as this is a hands-on tutorial.
