@@ -14,16 +14,15 @@
 
 ## Content ##
 
-This tutorial will teach participants to use and contribute to a new open-source Python package named [AI Explainability 360 (AIX360)](https://github.com/IBM/AIX360), a comprehensive and extensible toolkit that supports interpretability and explainability of data and machine learning models.
+This tutorial will teach participants to use and contribute to [AI Explainability 360 (AIX360)](https://github.com/IBM/AIX360), a comprehensive and extensible open-source Python package that supports interpretability and explainability of data and machine learning models.
 
-Our aim is to help educate multiple audiences, including data scientists working in different application domains, social scientists, domain experts, as well as machine learning researchers. To this end, we will present an overview of AI explainability, common terminology, an interactive web demo, and detailed Jupyter notebooks covering use cases in different domains. 
+Our aim is to help educate multiple audiences, including practicing data scientists working in different application domains, business leaders, domain experts, as well as machine learning researchers. To this end, we will present an overview of AI explainability, common terminology, an interactive web demo, and detailed Jupyter notebooks covering use cases in different domains. 
 
-A major motivation for creating AIX360 is that there are many ways to explain: data vs. model, direct vs. post-hoc, local vs. global. We will present a taxonomy to help practitioners navigate the explainability space. The toolkit itself includes eight state-of-the-art algorithms covering different modes of explanation along with proxy explainability metrics, and the interactive web demo will feature three of these algorithms.
+A major motivation for creating AIX360 is that there are many ways to explain: data vs. model, direct vs. post-hoc, local vs. global. We will present a taxonomy to help practitioners navigate the explainability space. The toolkit itself includes 10 state-of-the-art algorithms covering different modes of explanation along with two explainability metrics, and the interactive web demo will feature three of these algorithms.
 
 ### Outline ###
 
 * Introduction to AI explainability and AIX360
-* Background and glossary
 * [Interactive web demo](https://aix360.mybluemix.net/data)
 * Taxonomy for choosing explanation algorithms
 * Jupyter notebook examples
