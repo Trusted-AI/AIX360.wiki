@@ -10,7 +10,7 @@
 
 **Conference**: O'Reilly Strata Data & AI [[session link]](https://conferences.oreilly.com/strata-data-ai/stai-ca/public/schedule/detail/81525)      
 
-Tutorial slides
+**Tutorial slides**: To be posted
 
 ## Content ##
 
