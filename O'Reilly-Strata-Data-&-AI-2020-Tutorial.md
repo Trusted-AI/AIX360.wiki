@@ -6,9 +6,9 @@
 
 **Location**: San Jose, CA at the [San Jose Convention Center](https://conferences.oreilly.com/strata-data-ai/stai-ca/public/content/hotel), Room 210 B.   
 
-**Presenters**: Dennis Wei
+**Presenter**: Dennis Wei
 
-O'Reilly Strata Data & AI [[session link]](https://conferences.oreilly.com/strata-data-ai/stai-ca/public/schedule/detail/81525)      
+**Conference**: O'Reilly Strata Data & AI [[session link]](https://conferences.oreilly.com/strata-data-ai/stai-ca/public/schedule/detail/81525)      
 
 Tutorial slides
 
