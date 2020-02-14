@@ -1,4 +1,4 @@
-**AI Explainability 360**   
+**Introducing the AI Explainability 360 Open-Source Toolkit**   
     
 **Date**: Monday, March 16, 2020  
 
